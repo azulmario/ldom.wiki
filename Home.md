@@ -91,7 +91,7 @@ Reporte completo del análisis del rendimiento ante la base proporcionada para p
 
 ## Recomendaciones generales para optimizar el funcionamiento
 
-Para un mejor aprovechamiento del sistema de "Localización automatizada de domicilios geográficos"  <139.70.84.47:3838/ldom>, se recomienda lo siguiente:
+Para un mejor aprovechamiento del sistema de "Localización automatizada de domicilios geográficos"  <localhost:3838/ldom>, se recomienda lo siguiente:
 
 - Hacer una prueba previa con pocos datos, unos 10, para verificar que se estén utilizando correctamente los campos de entrada.
 - El archivo de Excel puede contener fórmulas para construir las variables de entrada, por ejemplo: '=SI(Q9,Q9,R9)' para juntar las variables S_NUM_EXT y S_LETRA_EXT. O bien '=EXTRAEB(E2,7,100)' para acortar un texto.
