@@ -241,7 +241,7 @@ Para este reporte se eligieron 600 direcciones sin remplazo y en cada procesamie
 ## Referencias
 
 Ross Quinlan (1986) Induction Decision Tree. Machine Learning [1979].
+
 Breiman et al. (1984) Classification and Regression Trees. Belmont, Calif.: Wadsworth.
+
 Sean C. Anderson, plyr: Split-Apply-Combine for Mortals, 2013. http://seananderson.ca/2013/12/01/plyr.html.
-
-
