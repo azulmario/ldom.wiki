@@ -1,10 +1,7 @@
----
-title: 'Reporte: Sobre la factibilidad de localización automatizada de domicilios geográficos'
-author: "Mario Hernández Morales"
-date: "Septiembre de 2015"
-output: html_document
-runtime: shiny
----
+# Reporte: Sobre la factibilidad de localización automatizada de domicilios geográficos
+> Mario Hernández Morales / Septiembre de 2015.
+
+***
 
 Para su desarrollo se implementa una técnica de inteligencia artificial denominada árbol de decisión.
 
