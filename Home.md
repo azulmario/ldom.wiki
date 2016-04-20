@@ -237,3 +237,11 @@ qplot(ad$Error[which(ad$Nivel == "Colonia" & ad$Error > 0)], geom="histogram", b
 ## Nota técnica
 
 Para este reporte se eligieron 600 direcciones sin remplazo y en cada procesamiento se utilizó un solo procesador a 2.2 Ghz. A parte se tiene un procesador exclusivo para Postgresql e independiente.
+
+## Referencias
+
+Ross Quinlan (1986) Induction Decision Tree. Machine Learning [1979].
+Breiman et al. (1984) Classification and Regression Trees. Belmont, Calif.: Wadsworth.
+Sean C. Anderson, plyr: Split-Apply-Combine for Mortals, 2013. http://seananderson.ca/2013/12/01/plyr.html.
+
+
